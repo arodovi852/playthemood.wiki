@@ -65,5 +65,7 @@ Organización del proyecto. Aquí estudiaremos las tecnologías y crearemos la e
 
 # Recursos
 
-
-
+- **Base de Datos:** MongoDB Atlas
+- **IDEs:** Visual Studio Code y Webstorm
+- **Despliegue:** Render y Docker
+- **Control de versiones:** Git
