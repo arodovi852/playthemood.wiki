@@ -9,7 +9,9 @@ La ejecución final se encuentra en el siguiente enlace: **[Planificación de Sp
 
 ## Sprint 1 (20 de octubre - 26 de octubre)
 
+
 Organización del proyecto. Aquí estudiaremos las tecnologías y crearemos la estructura inicial para nuestro proyecto.
+
 ---
 
 ## Sprint 2 (27 de octubre - 2 de noviembre)
