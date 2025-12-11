@@ -84,11 +84,11 @@ Esta aplicación web permite a los usuarios **generar playlists musicales person
 La documentación completa del proyecto se encuentra en la carpeta `/docs`:
 
 - [Problema y Objetivos](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/problema.md)
-- [Viabilidad Técnica](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/viabilidad-tecnica.md)
-- [Planificación de Sprints](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/planificacion-sprints.md)
+- [Viabilidad Técnica](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/viabilidad_tecnica.md)
+- [Planificación de Sprints](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/planificacion_sprints.md)
 - [Presupuesto Económico](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/presupuesto.md)
 - [Necesidades de Financiación](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/financiacion.md)
-- [Gestión de Recursos y Tiempos](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/gestion-recursos-tiempos.md)
+- [Gestión de Recursos y Tiempos](https://github.com/arodovi852/ProyectoIntermodularGrupal/blob/main/docs/gestion_recursos_tiempos.md)
 
 ---
 
