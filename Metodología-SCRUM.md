@@ -1,78 +1,95 @@
-# Organización final de los sprints y progreso del proyecto
+# Organización inicial de los sprints con el cálculo del presupuesto final
 
 ## Sprint 1 (20 de octubre - 26 de octubre)
+**Asignación de roles y organización del proyecto**
+- **Tiempo estimado:** 6 horas
+- **Tiempo real:** 4:00:00
+- **Diferencia de tiempo:** 4 horas
+- **Coste final:** 80 €
+- **Análisis:** Se tardó menos para poder comenzar con el proyecto cuanto antes, ya que además como no podríamos ser capaces de predecir los sprints futuros decidimos ir haciéndolos sobre la marcha. Esto en retrospectiva a lo mejor debería de haber sido más desarrollado, pero por lo general no tuvimos tantos errores
 
-Antes de comenzar con el proyecto, decidimos centrarnos en realmente comprender qué estábamos haciendo y en organizarnos como equipo de cara a un futuro. Ya habíamos definido correctamente la idea del proyecto, por lo que decidimos tomar entre todos cursos de MERN para aprenderlo, ya que era algo que nunca habíamos visto. Además, se asignaron los roles de Scrum Master y Product Owner a Alberto.
 
-Con esto hecho, como se iba a trabajar con la metodología Scrum, se tomó la decisión de que se rotarían entre sí los roles de desarrollador para que cada uno tocara una parte del proyecto, manteniendo el rol de Scrum Master y Product Owner a la misma persona para simplificar la organización.
-
-Al ser 3 personas, a cada uno se le asignaría una parte del proyecto, de forma que una persona trabajaría en el frontend, otra en el backend y otra en el diseño.
-
----
 
 ## Sprint 2 (27 de octubre - 2 de noviembre)
 
-Se comenzó con la siguiente división:
+### Desarrollo de un Wireframe junto a su MockUp
+- **Tiempo estimado:** 10 horas
+- **Tiempo real:** 24:33:00
+- **Diferencia de tiempo:** 14:33:00
+- **Coste final:** 500 €
+- **Análisis:** Por problemas de organización y mayor complejidad de diseño en nuestro programa, decidimos poner mayor atención al MockUp.
 
-- **César:** Desarrollo del backend  
-- **Fran:** Diseño del MockUp + Desarrollo del frontend  
-- **Alberto:** Diseño del Wireframe y MockUp + Organización del proyecto  
+### Desarrollo de una estructura básica del backend
+- **Tiempo estimado:** 12 horas
+- **Tiempo real:** 7:02:00
+- **Diferencia de tiempo:** 48 minutos
+- **Coste final:** 240 €
+- **Análisis:** Nuestro backend acabó siendo mucho menos complejo de lo que inicialmente pensábamos, cosa que surgía desde la falta de experiencia.
 
-Esto se realizó de esta forma puesto que sin tener el diseño iba a ser difícil tener el frontend, así que se priorizó esta parte del proyecto.
-
----
+### Implementación de la lógica básica (login, creación de usuario)
+- **Tiempo estimado:** 14 horas
+- **Tiempo real:** 22:00:00
+- **Diferencia de tiempo:** 8 horas
+- **Coste final:** 440 €
+- **Análisis:** Debido a problemas externos al proyecto, el perfil tardó más tiempo del necesario en desarrollarse.
 
 ## Sprint 3 (3 de noviembre - 9 de noviembre)
 
-Para seguir en este sprint, decidimos rotar nuestras responsabilidades:
+### Dockerización de la página
+- **Tiempo estimado:** 8 horas
+- **Tiempo real:** 8:00:00
+- **Coste final:** 160 €
+- **Análisis:** Se tardó lo esperado debido a experiencia utilizando Docker.
 
-- **César:** Desarrollo del frontend  
-- **Fran:** Dockerización del programa (Landing Page)  
-- **Alberto:** Desarrollo del backend + Organización del proyecto  
+### Inclusión de endpoints necesarios en el backend
+- **Tiempo estimado:** 12 horas
+- **Tiempo real:** 7:57:03
+- **Diferencia de tiempo:** -4 horas
+- **Coste final:** 160 €
+- **Análisis:** El backend de la página es mucho menos complejo de lo esperado, por lo que se acabó tardando mucho menos.
 
-Como iba a ser presentado por primera vez, decidimos darle un mayor enfoque a la dockerización del programa para su presentación inicial.
+### Creación de una estructura básica de las páginas y unirlas
+- **Tiempo estimado:** 15 horas
+- **Tiempo real:** 12:00:00
+- **Diferencia de tiempo:** -3 horas
+- **Coste final:** 240 €
+- **Análisis:** Como era una estructura básica y no estaban definidas, se tardó mucho menos de lo previsto.
 
----
 
 ## Sprint 4 (10 de noviembre - 16 de noviembre)
 
-Hubieron algunos contratiempos desarrollando nuestras partes del proyecto, por lo que nos repartimos las responsabilidades de la siguiente forma:
-
-- **César:** Desarrollo del login (frontend) + Diseño de estilos  
-- **Fran:** Desarrollo del backend  
-- **Alberto:** Desarrollo del frontend (generación de playlists) + Organización del proyecto  
-
----
+### Página de generación de playlist (backend + frontend + estilos)
+- **Tiempo estimado:** 20 horas
+- **Tiempo real:** 46:42:00
+- **Diferencia de tiempo:** 26:42:00
+- **Coste final:** 920 €
+- **Análisis:** Esta es la página que más cambios ha necesitado. Es la página de mayor complejidad, y sus elementos necesitan modificar el frontend y el backend enteramente. En un punto del desarrollo, se tuvo que cambiar completamente la estructura debido a modificaciones en el backend, por lo que el desarrollo de esta página fue la parte más complicada del desarrollo del proyecto. 
 
 ## Sprint 5 (17 de noviembre - 23 de noviembre)
 
-- **César:** Diseño de estilos  
-- **Fran:** Desarrollo del backend  
-- **Alberto:** Desarrollo del frontend (generación de playlists) + Organización del proyecto  
+### Página tras generar la playlist
+- **Tiempo estimado:** 18 horas
+- **Tiempo real:** 18:07:00
+- **Diferencia de tiempo:** 7 minutos
+- **Coste final:** 360 €
+- **Análisis:** Como previsto, esta página tardó el tiempo estimado en realizarse debido a que su complejidad dependía de la página de la generación de la playlist 
 
----
 
 ## Sprint 6 (24 de noviembre - 30 de noviembre)
 
-Habiendo podido progresar como esperado en esta parte y con el backend completamente terminado, pasamos al siguiente sprint, donde decidimos que, al haber terminado el backend y con 3 páginas aún por desarrollar, íbamos a desarrollar las páginas de la siguiente forma:
+### Página del perfil del usuario
+- **Tiempo estimado:** 16 horas
+- **Tiempo real:** 24 horas
+- **Diferencia de tiempo:** 8 horas
+- **Coste final:** 420 €
+- **Análisis:** Por problemas externos al proyecto, no se pudo llegar a completar esta tarea del todo, por lo que es difícil determinar con exactitud cuánto tiempo habría llegado a tardar, pero sí que es cierto que se tardaron 24 horas en lo que se pudo progresar.
 
-- **César:** Página del perfil (frontend + estilos)  
-- **Fran:** Página de playlist generada (frontend + estilos)  
-- **Alberto:** Página de generación de playlists (frontend + estilos) + Organización del proyecto  
+## Sprint 7 (1 de diciembre - 5 de diciembre)
 
----
-
-## Sprint 7 (1 de diciembre - 7 de diciembre)
-
-Para no complicar el desarrollo del trabajo, nos ceñimos a las mismas responsabilidades que el sprint pasado. Además, como se tendría que iniciar la documentación, se le asignó al Scrum Master / Product Owner las partes de la documentación que conciernen a la organización y el planteamiento del proyecto.
-
-- **César:** Página del perfil (frontend + estilos)  
-- **Fran:** Página de playlist generada (frontend + estilos)  
-- **Alberto:** Página de generación de playlists (frontend + estilos) + Documentación + Organización del proyecto  
-
----
-
-## Sprint 8 (8 de diciembre - 11 de diciembre)
-
-Al ser la última semana antes de la entrega del proyecto, nos hemos enfocado esta semana únicamente en los detalles para que la página funcione. Es decir: Corrección de errores y documentación.
+### Documentación del proyecto
+- **Tiempo estimado:** 10 horas
+- **Tiempo real:** 24 horas
+- **Diferencia de tiempo:** 14 horas
+- **Coste final:** 420 €
+- **Análisis:** Debido al desconocimiento e inexperiencia, no se pudo calcular correctamente cuánto se tardaría en documentar el proyecto entero, y se tardó más de lo esperado.
 
