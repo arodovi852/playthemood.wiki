@@ -10,8 +10,6 @@
 
 ## Sprint 2 (27 de octubre - 2 de noviembre)
 
-Se comenzó con la siguiente división:
-
 - **César:** Desarrollo del backend  
 - **Fran:** Diseño del MockUp + Desarrollo del frontend  
 - **Alberto:** Diseño del Wireframe y MockUp + Organización del proyecto  
